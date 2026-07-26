@@ -3,7 +3,7 @@
 
 The website features an elegant, editorial-inspired aesthetic with a warm color palette of rich browns and gold accents, creating an atmosphere of sophistication and trust. Key highlights include:
 
-- **Immersive Property Search** with advanced filtering by location, property type, and price range
+- **Immersive Property Search** with advanced filtering by location, property type, and price range 
 - **Curated Listings** showcasing luxury homes, villas, penthouses, and apartments with stunning photography
 - **Neighborhood Guides** exploring premier areas like Beverly Hills, Malibu, Manhattan, and Miami Beach
 - **Concierge Services** beyond traditional real estate—including property valuation, home staging, and relocation assistance
